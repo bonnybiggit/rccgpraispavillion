@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RCCG — Praise Pavilion</title>
+  <meta name="description" content="Praise Pavilion Church — sermons, programs, live streams, giving, contact." />
+  <style>
+    :root {
+      --primary:#1f6feb;
+      --muted:#6b7280;
+      --bg:#f7fafc;
+      --card:#ffffff;
+      --accent:#ff4d4f;
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;padding:0;background:var(--bg);color:#0f172a}
+    a{text-decoration:none;color:var(--primary)}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    header{background:linear-gradient(90deg,rgba(31,111,235,0.06),transparent);border-bottom:1px solid rgba(15,23,42,0.04);padding:16px 0}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand .logo{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 2px 8px rgba(15,23,42,0.06)}
+    .brand .title{font-weight:700;font-size:20px}
+    nav ul{display:flex;gap:14px;align-items:center;list-style:none;margin:0;padding:0}
+    .nav .cta{background:var(--primary);color:#fff;padding:8px 12px;border-radius:8px;font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center;padding:40px 0}
+    .hero-card{background:var(--card);padding:28px;border-radius:var(--radius);box-shadow:0 6px 24px rgba(15,23,42,0.06)}
+    .hero h1{margin:0 0 8px;font-size:34px}
+    .hero p{margin:0;color:var(--muted)}
+    .hero .buttons{margin-top:18px;display:flex;gap:10px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;border:1px solid transparent;font-weight:600}
+    .btn-primary{background:var(--primary);color:#fff}
+    .btn-outline{background:transparent;border-color:rgba(15,23,42,0.06)}
+
+    .live-box{background:#fff;border-radius:12px;padding:18px;text-align:center}
+    .live-badge{display:inline-block;background:var(--accent);color:#fff;padding:6px 10px;border-radius:999px;font-weight:700;margin-bottom:12px}
+    .live-player{width:100%;height:220px;background:#000;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff}
+
+    section{padding:26px 0}
+    h2{font-size:20px;margin:0 0 12px}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 4px 18px rgba(15,23,42,0.04)}
+
+    .leader{display:flex;gap:12px;align-items:center}
+    .leader img{width:100px;height:100px;border-radius:999px;object-fit:cover}
+
+
+      .church gally {display:flex;gap:12px;align-items:center}
+    .church img{width:200px;height:200px;
+      /* border-radius:999px; */
+      object-fit:cover}
+
+    .schedule{display:flex;flex-direction:column;gap:8px}
+    .schedule .item{display:flex;justify-content:space-between;padding:12px;border-radius:8px;background:linear-gradient(180deg,rgba(31,111,235,0.03),transparent)}
+
+    .sermon-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+    .vthumb{background:#111;color:#fff;height:140px;border-radius:8px;display:flex;align-items:center;justify-content:center}
+
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+    .gallery img{width:100%;height:100px;object-fit:cover;border-radius:8px}
+
+    .two-col{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    .map{height:220px;border-radius:8px;background:linear-gradient(90deg,rgba(15,23,42,0.03),transparent);display:flex;align-items:center;justify-content:center;color:var(--muted)}
+
+    footer{padding:24px 0;color:var(--muted);text-align:center}
+
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .two-col{grid-template-columns:1fr}
+      nav ul{display:none}
+    }
+
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;border:1px solid rgba(15,23,42,0.04);font-weight:600}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <img class="logo" src="RCCG LOGO.jpeg" alt="Logo">
+      <div>
+        <div class="title">RCCG Praise Pavilion</div>
+        <div class="muted" style="font-size:12px">A place of worship & transformation</div>
+      </div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#sermons">Sermons</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#live">Live</a></li>
+        <li><a href="#give">Give</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="pill" href="#live">🔴 Live</a>
+      <a class="cta" href="#give">Give</a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="home">
+
+  <section class="hero">
+    <div class="hero-card">
+      <h1>Welcome to Praise Pavilion</h1>
+      <p class="muted">Join us for powerful worship, life-transforming messages and community.</p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="#live">Watch Live</a>
+        <a class="btn btn-outline" href="#programs">Programs</a>
+      </div>
+    </div>
+
+    <aside class="live-box">
+      <div class="live-badge">LIVE NOW</div>
+      <div class="live-player" id="livePlayer">No active stream</div>
+      <div style="margin-top:12px">
+        <div class="muted">Watch on:</div>
+        <div style="display:flex;gap:8px;margin-top:8px;justify-content:center">
+          <a href="#">Facebook</a>
+          <a href="#">YouTube</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>Misson and Vision</h2>
+    <div class="card">
+
+      <!-- <p><strong>Moved to current place:</strong> 2010</p>
+      <p><strong>First pastor:</strong>Pastor Segun Oluwasuyi</p> -->
+      
+      <p class="muted"><p>1) To make heaven.</p>
+      <p>2) To take as many people with us.</p>
+      <p>3) To have a member of RCCG in every family of all nations.</p>
+      <p>4) To accomplish No. 1 above, holiness will be our lifestyle.</p>
+      <p>5) To accomplish No. 2 and 3 above, we will plant churches within 
+        five minutes walking distance in every city and town of developing countries and within five 
+        minutes driving distance in every city and town of developed countries.</p>
+      <p>6) We will pursue these objectives until every Nation in the world is reached for the Lord Jesus Christ</p>
+      
+</p>
+    </div>
+  </section>
+
+  <!-- LEADERSHIP -->
+  <section id="leadership">
+    <h2>Church Leadership</h2>
+    <div class="cards">
+      <div class="card leader">
+        <img src="Pastor Pic.jpeg" alt="Pastor">
+        <div><div style="font-weight:700">Pastor Segun Oluwasuyi</div><div class="muted">Senior Pastor</div></div>
+      </div>
+    </div>
+  </section>
+  
+ <!-- GALLERY -->
+  <section id="gally">
+    <h2>Gallery</h2>
+    <div class="church gally">
+      <div class="church gallery1">
+        <img src="pastormain.jpeg" alt="Pastor">
+        <img src="mayowa1.jpeg" alt="Pastor">
+        <img src="taiwo1.jpeg" alt="Pastor">
+        <img src="fathers1.jpeg" alt="Pastor">
+        <div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- PROGRAMS -->
+  <section id="programs">
+    <h2>Programs & Schedule</h2>
+    <div class="card schedule">
+      <div class="item"><div>Sunday Service</div><div class="muted">8:00 AM</div></div>
+      <div class="item"><div>Children's Church</div><div class="muted">9:00 AM</div></div>
+      <div class="item"><div>Midweek Prayer/Bible Study</div><div class="muted">Tuesday 5:30 PM</div></div>
+      <div class="item"><div>Anointing Service (Monthly)</div><div class="muted">First Sunday</div></div>
+      <div class="item"><div>Church Anniversary</div><div class="muted">Annually, November</div></div>
+    </div>
+  </section>
+
+  <!-- Other sections (Sermons, Gallery, Live, Give, Contact) remain same -->
+
+</main>
+
+<footer>
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div class="muted">© Praise Pavilion • All rights reserved</div>
+      <div class="muted">Built and Designed with ❤️ by Oluwatobiloba</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click',function(e){
+      const el=document.querySelector(this.getAttribute('href'));
+      if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth',block:'start'});}
+    });
+  });
+</script>
+
+</body>
+</html>
